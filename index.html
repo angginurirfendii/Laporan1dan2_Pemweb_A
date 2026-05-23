@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan Pemweb A</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 800px;
+      margin: 80px auto;
+      background-color: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      text-align: center;
+    }
+
+    h1 {
+      color: #2f3e4d;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .menu a {
+      display: block;
+      padding: 15px;
+      background-color: #2f3e4d;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .menu a:hover {
+      background-color: #1f2a35;
+      transform: scale(1.03);
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 14px;
+      color: #777;
+    }
+
+    @media (max-width: 600px) {
+      .menu {
+        grid-template-columns: 1fr;
+      }
+
+      .container {
+        margin: 40px auto;
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Halaman Utama Laporan Pemweb A</h1>
+    <p>Silakan pilih menu halaman yang ingin dibuka.</p>
+
+    <div class="menu">
+      <a href="akun.html">Halaman Akun</a>
+      <a href="inventaris.html">Halaman Inventaris</a>
+      <a href="pendaftaran.html">Halaman Pendaftaran</a>
+      <a href="stok.html">Halaman Stok</a>
+    </div>
+
+    <div class="footer">
+      <p>Anggi Nur Irfendi | Laporan Pemweb A</p>
+    </div>
+  </div>
+
+</body>
+</html>
